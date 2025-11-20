@@ -1,0 +1,186 @@
+/* ================================
+   MAIN CAROUSEL IMAGES
+================================ */
+.main {
+    height: 80vh;
+    width: 100%;
+}
+
+.div_class1, .div_class2 {
+    height: 80vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Carousel 1 image */
+.div_class1 {
+    background-image: url('./Car1.jpg');
+}
+
+/* Carousel 2 image */
+.div_class2 {
+    background-image: url('./Car3.jpg');
+}
+
+/* Carousel Text */
+/* .h1, .h2, .h3, .h4 {
+    text-align: center;
+    margin: 0;
+    padding-top: 20vh;
+} */
+
+.h1, .h2, .h3, .h4 {
+    margin: 5px 0;          /* remove big top/bottom margins */
+    padding-top: 0;         /* remove previous padding */
+    text-align: center;
+}
+
+.h1 { font-size: 50px; }
+.h2 { font-size: 60px; color: rgba(255, 13, 0, 0.968); margin-top: -1.5%; }
+
+.h3 { font-size: 60px; color: yellow; }
+.h4 { font-size: 50px; color: whitesmoke; margin-top: -1%; }
+
+/* ================================
+   CHOOSE CAR SECTION
+================================ */
+.h5 {
+    font-size: 50px;
+    text-align: center;
+    margin-top: 3%;
+}
+.h6 {
+    color: yellow;
+}
+
+.h7 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5%;
+    margin-left: 10%;
+    margin-top: 3%;
+}
+
+.c1 {
+    width: 27%;
+    height: 450px;
+    margin-bottom: 30px;
+}
+
+.i1 {
+    height: 250px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.Home_div { margin-top: 20px; }
+
+.Home_button {
+    background-color: rgba(255, 166, 0, 0.67);
+    height: 35px;
+    width: 100%;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ================================
+   🔥 FULLY RESPONSIVE SECTION
+================================ */
+
+/* ----------- TABLETS (max 900px) ----------- */
+@media (max-width: 900px) {
+
+    .h1, .h2, .h3, .h4 {
+        padding-top: 25vh;
+        font-size: 38px;
+    }
+
+    .h7 {
+        margin-left: 5%;
+        gap: 3%;
+    }
+
+    .c1 {
+        width: 45%;
+        height: auto;
+    }
+
+    .i1 {
+        height: 200px;
+    }
+
+    .Home_button {
+        height: 40px;
+        font-size: 14px;
+    }
+}
+
+/* ----------- MOBILE PHONES (max 600px) ----------- */
+@media (max-width: 600px) {
+
+    .div_class1, .div_class2 {
+        height: 35vh;               /* smaller height */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;    /* center text vertically */
+        align-items: center;
+    }
+
+    .h1, .h2, .h3, .h4 {
+        font-size: 22px;            /* smaller font */
+        margin: 2px 0;              /* reduce space between headings */
+        padding-top: 0;             /* remove padding */
+        text-align: center;
+    }
+
+    .h5 {
+        font-size: 28px;            /* scale down section title */
+        margin-top: 10px;
+    }
+
+    .h7 {
+        margin-left: 0;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .c1 {
+        width: 90%;
+        height: auto;
+    }
+
+    .i1 {
+        height: 150px;
+    }
+
+    .Home_button {
+        height: 36px;
+        font-size: 12px;
+    }
+}
+
+/* ----------- SMALL MOBILE (max 400px) ----------- */
+@media (max-width: 400px) {
+
+    .h1, .h2, .h3, .h4 {
+        font-size: 20px;
+        padding-top: 15vh;
+    }
+
+    .h5 {
+        font-size: 26px;
+    }
+
+    .i1 {
+        height: 150px;
+    }
+
+    .Home_button {
+        height: 36px;
+        font-size: 12px;
+    }
+}

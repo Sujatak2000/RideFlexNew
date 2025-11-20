@@ -1,0 +1,67 @@
+/* .receipt-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f9fafc;
+  padding: 16px;
+}
+
+.receipt-card {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 16px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  position: relative;
+  padding: 16px !important;
+  text-align: left;
+}
+
+.receipt-card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 18px;
+  padding: 2px;
+  background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+  z-index: -1;
+}
+
+.receipt-details p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.print-button {
+  margin-top: 16px;
+  text-align: center;
+}
+
+@media print {
+  .print-button {
+    display: none;
+  }
+
+  .receipt-card {
+    box-shadow: none;
+    border: none;
+  }
+
+  body {
+    background-color: white;
+  }
+} */
+ 
+.payment-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.receipt-card {
+  print-color-adjust: exact;
+}
+

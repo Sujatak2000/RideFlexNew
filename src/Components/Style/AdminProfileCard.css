@@ -1,0 +1,55 @@
+.admin-dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #0c1033;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.sidebar h1 {
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.sidebar ul li {
+  padding: 8px 0;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.sidebar ul li ul {
+  padding-left: 15px;
+  margin-top: 5px;
+}
+
+.sidebar ul li ul li {
+  font-size: 14px;
+  padding: 5px 0;
+}
+
+.sidebar ul li.logout {
+  background-color: #ff4d4f;
+  color: white;
+  padding: 10px;
+  margin-top: 30px;
+  border-radius: 4px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.content-area {
+  flex: 1;
+  padding: 30px;
+  background-color: #fff;
+}

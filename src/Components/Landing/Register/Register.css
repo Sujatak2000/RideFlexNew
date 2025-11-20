@@ -1,0 +1,175 @@
+/* ===========================
+   GLOBAL RESET
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===========================
+   REGISTER MAIN CONTAINER
+=========================== */
+.Register_main_div {
+    background-color: aliceblue;
+    min-height: 100vh;
+    padding: 20px 0;
+}
+
+/* Form container */
+.Register_container {
+    font-size: 14px;
+    background-color: white;
+    width: 500px;
+    max-width: 95%;
+    padding: 25px;
+    margin: 50px auto;
+    border-top: 5px solid black;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    position: relative;
+}
+
+/* Heading */
+.Register_container h1 {
+    font-size: 26px;
+    line-height: 1.2;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ===========================
+   INPUTS
+=========================== */
+.Register_input_name,
+.text_name,
+.text_name1,
+.R_select {
+    width: 100%;
+    padding: 10px 15px 10px 40px;
+    margin: 15px auto;
+    display: block;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Half-width inputs */
+.text_name1 {
+    width: 48%;
+    margin-right: 4%;
+    display: inline-block;
+}
+
+/* Logo inside inputs */
+.Register_logo1,
+.Register_logo2 {
+    position: absolute;
+    font-size: 18px;
+    color: black;
+    top: 12px;
+    left: 10px;
+}
+
+/* Submit button */
+.R_button {
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    padding: 12px;
+    width: 100%;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.R_button:hover {
+    background-color: #ff9100;
+}
+
+/* Labels / span text */
+.R_span,
+.R_label {
+    display: inline-block;
+    margin: 5px 0;
+}
+
+/* ===========================
+   RESPONSIVE MEDIA QUERIES
+=========================== */
+
+/* Tablets */
+@media (max-width: 900px) {
+    .Register_container {
+        width: 70%;
+        padding: 20px;
+    }
+
+    .text_name1 {
+        width: 48%;
+        margin-right: 4%;
+    }
+}
+
+/* Mobile Phones */
+@media (max-width: 600px) {
+    .Register_container {
+        width: 90%;
+        margin: 30px auto;
+        padding: 15px;
+    }
+
+    .text_name1 {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .R_button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .Register_container h1 {
+        font-size: 22px;
+    }
+
+    .Register_input_name,
+    .text_name,
+    .text_name1,
+    .R_select {
+        padding-left: 35px;
+        font-size: 14px;
+    }
+
+    .Register_logo1,
+    .Register_logo2 {
+        top: 10px;
+        left: 8px;
+        font-size: 16px;
+    }
+}
+
+/* Small Mobile Devices (400px) */
+@media (max-width: 400px) {
+    .Register_container h1 {
+        font-size: 20px;
+    }
+
+    .R_button {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .Register_input_name,
+    .text_name,
+    .text_name1,
+    .R_select {
+        padding-left: 30px;
+    }
+
+    .Register_logo1,
+    .Register_logo2 {
+        font-size: 14px;
+    }
+}

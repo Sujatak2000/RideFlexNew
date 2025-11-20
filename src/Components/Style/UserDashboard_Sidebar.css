@@ -1,0 +1,125 @@
+/* Main container */
+.adminDashboard_main_div {
+    width: 250px;
+    min-height: 100vh;
+    background-color: #191838;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Logo */
+.adminDashboard_main_div h2 {
+    font-size: 28px;
+    color: white;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+ur, ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Menu items */
+li {
+    margin-bottom: 10px;
+}
+
+.menu-button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.menu-button span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+
+.menu-button:hover {
+    color: #9b75ff;
+}
+
+/* Submenu */
+.adminDashboard_submenu {
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.adminDashboard_submenu li {
+    margin: 0;
+}
+
+.adminDashboard_submenu a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.adminDashboard_submenu a:hover {
+    color: #9b75ff;
+}
+
+/* Direct Links like Booking & Payment */
+.link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.link:hover {
+    color: #9b75ff;
+}
+
+/* Logout Button */
+.logout-button {
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 90%;
+}
+
+.logout-button:hover {
+    background-color: #dc2626;
+}
+
+
+
+
+.admin-layout      {display:flex;height:100vh;}
+.sidebar           {width:260px;background:#111130;color:#fff;padding:24px 16px;}
+.content-wrap      {flex:1;background:#fff;padding:24px;overflow-y:auto;}
+ul                {list-style:none;margin:0;padding:0;}
+.link, .menu-button {color:inherit;text-decoration:none;display:flex;gap:8px;align-items:center;}
+.menu-button       {background:none;border:none;width:100%;justify-content:space-between;padding:8px 0;font:inherit;cursor:pointer;}
+.submenu           {margin-left:20px;margin-top:4px;}

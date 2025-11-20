@@ -1,0 +1,68 @@
+/* ===========================
+   MAIN WRAPPER
+===========================*/
+.c2 {
+    /* border: 2px solid green; */
+    width: 90%;
+    max-width: 600px;
+    height: auto;
+    margin: 20px auto;
+    padding: 20px;
+    background: linear-gradient(rgba(255, 255, 255, 0.5),
+                                rgba(0, 0, 0, 0.4)),
+                url('./backroung.jpg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: black;
+    border-radius: 10px;
+}
+
+.c2 img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+/* ===========================
+   CONTACT CARD
+===========================*/
+.c3 .ant-card {
+    /* border: 2px solid red; */
+    width: 90%;
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 15px;
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+
+
+/* ===========================
+   CONTACT DIV
+===========================*/
+.Contact_div {
+    width: 90%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(240, 240, 240, 0.6);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.Contact_h {
+    color: rgb(255, 196, 0);
+    font-size: 28px;
+}
+
+
+/* ===========================
+   RESPONSIVE TEXT
+===========================*/
+@media (max-width: 600px) {
+    .Contact_h {
+        font-size: 22px;
+    }
+}

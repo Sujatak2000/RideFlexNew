@@ -1,0 +1,73 @@
+/* MAIN HEADER */
+.header-container {
+  background-color: #ff9100;
+  color: white;
+  width: 100%;
+  padding: 8px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* LEFT SIDE */
+.header-left {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+
+/* RIGHT SIDE */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.header-link {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* ---------- MOBILE RESPONSIVE ---------- */
+
+@media (max-width: 768px) {
+  /* Header stacked vertically */
+  .header-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding-left: 20px;
+  }
+
+  /* Left side text becomes vertical */
+  .header-left {
+    flex-direction: column;
+    gap: 5px;
+    font-size: 13px;
+  }
+
+  /* Icons + login/register in one row but smaller */
+  .header-right {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .header-link {
+    font-size: 12px;
+  }
+}
+
+/* ---------- SMALL MOBILE (very small phones) ---------- */
+@media (max-width: 480px) {
+  .header-left span {
+    font-size: 12px;
+  }
+
+  .header-right span,
+  .header-link {
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,29 @@
+.payment-details-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.payment-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.payment-table th, .payment-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.payment-table th {
+  background-color: #4e4eff;
+  color: white;
+}
+
+.payment-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.payment-table tr:hover {
+  background-color: #ddd;
+}

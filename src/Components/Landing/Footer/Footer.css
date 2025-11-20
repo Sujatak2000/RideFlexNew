@@ -1,0 +1,185 @@
+/* ------------------------------
+   FOOTER MAIN
+------------------------------ */
+.footer-main {
+    background-color: black;
+    padding: 20px;
+    margin-top: 20px;
+    color: white;
+}
+
+.footer-header h1 {
+    text-align: center;
+    color: white;
+    font-size: 28px;
+}
+
+
+/* ------------------------------
+   BRANCHES SECTION
+------------------------------ */
+.branches-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.branches-container div {
+    width: 220px;
+    margin: 10px;
+}
+
+.divider {
+    margin: 20px 0;
+    border-top: 2px solid #ccc;
+}
+
+
+/* ------------------------------
+   FOOTER BOTTOM
+------------------------------ */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+
+/* ------------------------------
+   LINKS SECTION
+------------------------------ */
+.footer-links {
+    flex: 1;
+    min-width: 240px;
+    padding-left: 40px;
+}
+
+.footer-links h1 {
+    margin-bottom: 10px;
+    font-size: 22px;
+    color: white;
+}
+
+.links-columns {
+    display: flex;
+    gap: 25px;
+}
+
+.links-columns p {
+    margin: 5px 0;
+    cursor: pointer;
+    color: #ccc;
+}
+
+.links-columns p:hover {
+    color: #ffb400;
+}
+
+
+/* ------------------------------
+   RECENT CARS SECTION
+------------------------------ */
+.recent-cars {
+    flex: 2;
+    min-width: 300px;
+}
+
+.recent-cars h1 {
+    margin-bottom: 10px;
+    font-size: 22px;
+    color: white;
+}
+
+.recent-cars-top,
+.recent-cars-bottom {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.car-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.car-image-container {
+    width: 60px;
+    height: 60px;
+}
+
+.car-image_footer {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.footer_font {
+    color: white;
+}
+
+
+/* ----------------------------------------------------------
+      📱 MOBILE RESPONSIVE (max-width: 600px)
+---------------------------------------------------------- */
+@media (max-width: 600px) {
+
+    .footer-header h1 {
+        font-size: 22px;
+    }
+
+    .branches-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-links {
+        padding-left: 0px;
+        text-align: center;
+    }
+
+    .links-columns {
+        justify-content: center;
+    }
+
+    .recent-cars {
+        text-align: center;
+    }
+
+    .recent-cars-top,
+    .recent-cars-bottom {
+        justify-content: center;
+    }
+
+    .car-item {
+        justify-content: center;
+    }
+
+    .car-image-container {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+
+/* ----------------------------------------------------------
+      📱📱 TABLET RESPONSIVE (600px–900px)
+---------------------------------------------------------- */
+@media (min-width: 600px) and (max-width: 900px) {
+
+    .footer-links {
+        padding-left: 20px;
+    }
+
+    .recent-cars {
+        flex: 1;
+    }
+
+    .links-columns {
+        gap: 20px;
+    }
+}

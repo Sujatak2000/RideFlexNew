@@ -1,0 +1,89 @@
+/* ===================
+      DESKTOP VIEW
+=================== */
+
+.center {
+    text-align: center;
+    text-decoration: double;
+    margin-top: 7%;
+    font-size: 50px;
+    font-style: oblique;
+}
+
+.color {
+    color: rgba(255, 187, 0, 0.892);
+    text-align: left;
+}
+
+.main_div {
+    width: 30%;
+    height: auto;
+    margin-left: 38%;
+    margin-top: 3%;
+}
+
+.list {
+    list-style: none;
+    font-size: 20px;
+    line-height: 2.5;
+}
+
+.saftyvideo {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+
+
+/* ===================
+      TABLET VIEW
+=================== */
+@media (max-width: 900px) {
+
+    .center {
+        font-size: 40px;
+        margin-top: 10%;
+    }
+
+    .main_div {
+        width: 50%;
+        margin-left: 25%;
+        margin-top: 5%;
+    }
+
+    .list {
+        font-size: 18px;
+        line-height: 2;
+    }
+}
+
+
+
+/* ===================
+      MOBILE VIEW
+=================== */
+@media (max-width: 600px) {
+
+    .center {
+        font-size: 30px;
+        margin-top: 12%;
+    }
+
+    .main_div {
+        width: 85%;
+        margin-left: 8%;
+        margin-top: 8%;
+    }
+
+    .list {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .saftyvideo {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+}

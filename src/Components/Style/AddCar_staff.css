@@ -1,0 +1,237 @@
+/* .add-car-container {
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, #ffecd2 0%, #fcb69f 100%);
+  padding: 20px;
+}
+
+.add-car-card {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+}
+
+.add-car-btn {
+  background-color: #ff7e5f;
+  border-color: #ff7e5f;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.add-car-btn:hover {
+  background-color: #feb47b;
+  border-color: #feb47b;
+} */
+
+
+
+/* .add-car-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f9fafc;
+  padding: 16px;
+}
+
+.add-car-compact {
+  width: 100%;
+  max-width: 400px;
+  height: 80vh;
+  border-radius: 16px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  position: relative;
+}
+
+.add-car-compact::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 18px;
+  padding: 2px;
+  background: linear-gradient(90deg, #ff7e5f, #feb47b);
+  z-index: -1;
+}
+
+.submit-btn {
+  background-color: #ff7e5f;
+  border-color: #ff7e5f;
+  border-radius: 6px;
+  font-weight: 600;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #feb47b;
+  border-color: #feb47b;
+} */
+
+
+
+
+/* 
+.add-car-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f9fafc;
+  padding: 16px;
+}
+
+.add-car-compact {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 16px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  position: relative;
+  margin-bottom: 4%;
+  padding: 16px !important;
+}
+
+.add-car-compact::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 18px;
+  padding: 2px;
+  background: linear-gradient(90deg, #ff7e5f, #feb47b);
+  z-index: -1;
+}
+
+.add-car-compact .ant-card-body {
+  padding: 0 !important;
+}
+
+.add-car-compact .ant-form-item {
+  margin-bottom: 10px; 
+}
+
+.submit-btn {
+  background-color: #ff7e5f;
+  border-color: #ff7e5f;
+  border-radius: 6px;
+  font-weight: 600;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #feb47b;
+  border-color: #feb47b;
+} */
+
+
+
+/* .add-car-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f9fafc;
+  padding: 16px;
+}
+
+.add-car-card {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 16px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  position: relative;
+  padding: 16px !important;
+}
+
+.add-car-card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 18px;
+  padding: 2px;
+  background: linear-gradient(90deg, #ff7e5f, #feb47b);
+  z-index: -1;
+}
+
+.add-car-card .ant-card-body {
+  padding: 0 !important;
+}
+
+.add-car-card .ant-form-item {
+  margin-bottom: 12px;
+}
+
+.submit-btn {
+  background-color: #ff7e5f;
+  border-color: #ff7e5f;
+  border-radius: 6px;
+  font-weight: 600;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #feb47b;
+  border-color: #feb47b;
+} */
+
+
+
+
+.add-car-container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.add-car-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.car-form .form-group {
+  margin-bottom: 15px;
+}
+
+.car-form label {
+  display: block;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.car-form input,
+.car-form select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.submit-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #0056b3;
+}

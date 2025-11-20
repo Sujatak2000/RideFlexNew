@@ -1,0 +1,101 @@
+/* =========================
+        DESKTOP VIEW
+========================= */
+
+.s1 {
+    color: rgb(255, 196, 0);
+}
+
+.d_main {
+    text-align: center;
+    font-size: 50px;
+    margin-top: 5%;
+}
+
+.s2 {
+    color: rgb(255, 153, 0);
+    font-size: 20px;
+}
+
+.d_main1 {
+    width: 80%;
+    margin-top: 2%;
+    margin-left: 10%;
+    line-height: 2.5;
+}
+
+.head_h {
+    color: red;
+    text-transform: uppercase;
+}
+
+.head_h1 {
+    color: rgb(255, 208, 0);
+    font-size: 25px;
+}
+
+.d_main2 {
+    margin-left: 3%;
+}
+
+
+
+/* =========================
+        TABLET VIEW
+========================= */
+@media (max-width: 900px) {
+
+    .d_main {
+        font-size: 40px;
+        margin-top: 7%;
+    }
+
+    .s2 {
+        font-size: 18px;
+    }
+
+    .d_main1 {
+        width: 90%;
+        margin-left: 5%;
+    }
+
+    .head_h1 {
+        font-size: 22px;
+    }
+
+    .d_main2 {
+        margin-left: 2%;
+    }
+}
+
+
+
+/* =========================
+        MOBILE VIEW
+========================= */
+@media (max-width: 600px) {
+
+    .d_main {
+        font-size: 28px;
+        margin-top: 10%;
+    }
+
+    .s2 {
+        font-size: 16px;
+    }
+
+    .d_main1 {
+        width: 95%;
+        margin-left: 2.5%;
+        line-height: 2;
+    }
+
+    .head_h1 {
+        font-size: 20px;
+    }
+
+    .d_main2 {
+        margin-left: 0%;
+        text-align: left;   /* Mobile readability better */
+    }
+}

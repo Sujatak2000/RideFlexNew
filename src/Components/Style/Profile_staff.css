@@ -1,0 +1,45 @@
+.staff-profile-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f9fafc;
+  padding: 16px;
+}
+
+.staff-profile-card {
+  width: 50%;
+  max-width: 300px;
+  border-radius: 16px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  position: relative;
+  padding: 16px !important;
+  text-align: left;
+}
+
+.staff-profile-card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 18px;
+  padding: 2px;
+  background: linear-gradient(90deg, #ff7e5f, #feb47b);
+  z-index: -1;
+}
+
+.staff-avatar img {
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.profile-buttons {
+  margin-top: 16px;
+  display: flex;
+  justify-content: space-around;
+}
