@@ -13,10 +13,9 @@ import Dashboard from './Components/Pages/Dashboard'
 import Booking from './Components/Pages/Booking'
 import AddBranch_user from './Components/Pages/AddBranch_user'
 import ViewBranch_user from './Components/Pages/ViewBranch_user'
-import AddCar_user from './Components/Pages/AddCar_user'
-import ViewCar_user from './Components/Pages/ViewCar_user'
+
 import Booking_user from './Components/Pages/Booking_user'
-import Payment_user from './Components/Pages/Payment_user'
+
 import AdminProfile from './Components/Pages/AdminProfile'
 import StaffProfile from './Components/Pages/StaffProfile'
 import UserProfile from './Components/Pages/UserProfile'
