@@ -140,36 +140,5 @@ export default function App() {
       </Routes>
     </BrowserRouter>
 
-//     <BrowserRouter>
-//   <Routes>
-
-//     {/* Public Landing Page */}
-//     <Route path="/" element={<PublicRoute><Landing /></PublicRoute>} />
-//     <Route path="/login" element={<PublicRoute><Login/></PublicRoute>} />
-
-
-//     {/* Admin Dashboard Pages */}
-//     <Route path="/adminDashboard" element={<ProtectedRoute allowedRoles={['admin']}><AdminDashboard /></ProtectedRoute>} />
-//     <Route path="/adminDashboard/dashboard" element={<ProtectedRoute allowedRoles={['admin']}><Dashboard /></ProtectedRoute>} />
-//     <Route path="/adminDashboard/branch/add" element={<ProtectedRoute allowedRoles={['admin']}><AddBranch /></ProtectedRoute>} />
-//     <Route path="/adminDashboard/branch/view" element={<ProtectedRoute allowedRoles={['admin']}><ViewBranch /></ProtectedRoute>} />
-//     <Route path="/adminDashboard/car/add" element={<ProtectedRoute allowedRoles={['admin']}><AddCar /></ProtectedRoute>} />
-//     <Route path="/adminDashboard/car/view" element={<ProtectedRoute allowedRoles={['admin']}><ViewCar /></ProtectedRoute>} />
-//     <Route path="/adminDashboard/booking" element={<ProtectedRoute allowedRoles={['admin']}><Booking /></ProtectedRoute>} />
-//     <Route path="/adminDashboard/payment" element={<ProtectedRoute allowedRoles={['admin']}><Payment /></ProtectedRoute>} />
-
-//     {/* User Dashboard Pages */}
-//     <Route path="/userDashboard" element={<ProtectedRoute allowedRoles={['customer', 'staff']}><UserDashboard /></ProtectedRoute>} />
-//     <Route path="/userDashboard/dashboard" element={<ProtectedRoute allowedRoles={['customer', 'staff']}><Dashboard /></ProtectedRoute>} />
-//     <Route path="/userDashboard/branch/add" element={<ProtectedRoute allowedRoles={['customer', 'staff']}><AddBranch_user /></ProtectedRoute>} />
-//     <Route path="/userDashboard/branch/view" element={<ProtectedRoute allowedRoles={['customer', 'staff']}><ViewBranch_user /></ProtectedRoute>} />
-//     <Route path="/userDashboard/car/add" element={<ProtectedRoute allowedRoles={['customer', 'staff']}><AddCar_user /></ProtectedRoute>} />
-//     <Route path="/userDashboard/car/view" element={<ProtectedRoute allowedRoles={['customer', 'staff']}><ViewCar_user /></ProtectedRoute>} />
-//     <Route path="/userDashboard/booking" element={<ProtectedRoute allowedRoles={['customer', 'staff']}><Booking_user /></ProtectedRoute>} />
-//     <Route path="/userDashboard/payment" element={<ProtectedRoute allowedRoles={['customer', 'staff']}><Payment_user /></ProtectedRoute>} />
-
-//   </Routes>
-// </BrowserRouter>
-
   );
 }

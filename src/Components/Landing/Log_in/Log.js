@@ -165,7 +165,7 @@ function Login() {
 
           {/* 🔵 Forgot Password Link */}
           <div style={{ textAlign: "right", margin: "5px 0" }}>
-            <Link to="/forgot-password" style={{ color: "blue", textDecoration: "none", fontSize: "14px" }}>
+            <Link to="/forgot-password" style={{ color:"#ff9100" , textDecoration: "none", fontSize: "14px" }}>
               Forgot Password?
             </Link>
           </div>

@@ -1,38 +1,15 @@
-// import React from 'react';
-// import './Sub_Header.css';
-// import { Link } from 'react-router-dom';
-// import img from './Black and White Simple Elegant Car Service Logo.png';
-
-// function Sub_Header() {
-//   return (
-//     <div>
-//       <ul className='sub-header'>
-//         <div className='logo-container'>
-//           <img className='logo-image' src={img} alt="logo" />
-//         </div>
-//         <div className='nav-links'>
-//           <li><Link to='/'>HOME</Link></li>
-//           {/* <li><Link to='/choose'>CHOOSE CAR</Link></li> */}
-//           <li><Link to='/Safety'>SAFETY TIPS</Link></li>
-//           <li><Link to='/TC'>T&C</Link></li>
-//           <li><Link to='/Franchise'>FRANCHISE</Link></li>
-//           <li><Link to='/contact'>CONTACT US</Link></li>
-//         </div>
-//       </ul>
-//     </div>
-//   );
-// }
-
-// export default Sub_Header;
 
 
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import './Sub_Header.css';
-import img from './Black and White Simple Elegant Car Service Logo.png';
+import img from './logo.png';
 
 function Sub_Header() {
   const [menuOpen, setMenuOpen] = useState(false);
+
+  // Close menu on link click
+  const closeMenu = () => setMenuOpen(false);
 
   return (
     <nav className="sub-header">
@@ -50,11 +27,11 @@ function Sub_Header() {
 
       {/* Navigation Links */}
       <ul className={menuOpen ? "nav-links active" : "nav-links"}>
-        <li><Link to="/">HOME</Link></li>
-        <li><Link to="/Safety">SAFETY TIPS</Link></li>
-        <li><Link to="/TC">T&C</Link></li>
-        <li><Link to="/Franchise">FRANCHISE</Link></li>
-        <li><Link to="/contact">CONTACT US</Link></li>
+        <li><Link to="/" onClick={closeMenu}>HOME</Link></li>
+        <li><Link to="/Safety" onClick={closeMenu}>SAFETY TIPS</Link></li>
+        <li><Link to="/TC" onClick={closeMenu}>T&C</Link></li>
+        <li><Link to="/Franchise" onClick={closeMenu}>FRANCHISE</Link></li>
+        <li><Link to="/contact" onClick={closeMenu}>CONTACT US</Link></li>
       </ul>
     </nav>
   );

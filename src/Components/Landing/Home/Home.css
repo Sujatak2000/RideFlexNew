@@ -86,6 +86,10 @@
     font-weight: bold;
     cursor: pointer;
 }
+img {
+    border: none !important;
+    outline: none !important;
+}
 
 /* ================================
    🔥 FULLY RESPONSIVE SECTION
@@ -118,28 +122,45 @@
         font-size: 14px;
     }
 }
-
 /* ----------- MOBILE PHONES (max 600px) ----------- */
 @media (max-width: 600px) {
 
     .div_class1, .div_class2 {
-        height: 35vh;               /* smaller height */
+        height: 45vh;                /* Height adjust ki taaki image proper dikhe */
         display: flex;
         flex-direction: column;
-        justify-content: center;    /* center text vertically */
+        justify-content: flex-start; /* IMPORTANT: Ye text ko upar (Top) se shuru karega */
         align-items: center;
+        padding-top: 40px;           /* Upar se thoda gap diya taaki header se na chipke */
     }
 
-    .h1, .h2, .h3, .h4 {
-        font-size: 22px;            /* smaller font */
-        margin: 2px 0;              /* reduce space between headings */
-        padding-top: 0;             /* remove padding */
-        text-align: center;
+    /* Pehla Text (RideFlex / Book A CAR) */
+    .h1, .h3 {
+        font-size: 24px;             /* Font chhota kiya mobile ke hisab se */
+        margin: 0;                   /* Extra space hatayi */
+        padding: 0;
+        margin-bottom: 5px;          /* Agle text se thoda sa gap */
+        line-height: 1.2;
     }
 
+    /* Dusra Text (TRIP BEST / IN RELIABLE...) */
+    .h2{
+        font-size: 35px;             /* Isko thoda highlight rakha par pehle se chhota */
+        margin: 0;                   /* Margin hataya taaki ye upar wale text ke paas aa jaye */
+        padding: 0;
+        line-height: 1.2;
+    }
+    .h4 {
+        font-size: 20px;             /* Isko thoda highlight rakha par pehle se chhota */
+        margin: 0;                   /* Margin hataya taaki ye upar wale text ke paas aa jaye */
+        padding: 0;
+        line-height: 1.2;
+    }
+
+    /* Choose Car Section styling */
     .h5 {
-        font-size: 28px;            /* scale down section title */
-        margin-top: 10px;
+        font-size: 26px;             /* Section heading choti ki */
+        margin-top: 15px;
     }
 
     .h7 {
@@ -154,33 +175,12 @@
     }
 
     .i1 {
-        height: 150px;
+        height: 180px;
     }
 
     .Home_button {
-        height: 36px;
-        font-size: 12px;
-    }
-}
-
-/* ----------- SMALL MOBILE (max 400px) ----------- */
-@media (max-width: 400px) {
-
-    .h1, .h2, .h3, .h4 {
-        font-size: 20px;
-        padding-top: 15vh;
-    }
-
-    .h5 {
-        font-size: 26px;
-    }
-
-    .i1 {
-        height: 150px;
-    }
-
-    .Home_button {
-        height: 36px;
-        font-size: 12px;
+        height: 38px;
+        font-size: 13px;
+        margin-bottom: 15px;
     }
 }

@@ -1,206 +1,238 @@
 /* ===========================
-       DEFAULT (DESKTOP)
+   GLOBAL RESET
 =========================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
 
+/* ===========================
+   HEADINGS & TEXT
+=========================== */
 .Franchise_head {
-    color: rgba(165, 42, 42, 0.521);
-    text-align: center;
-    font-size: 40px;
-    margin-top: 5%;
+  color: #a52a2a;
+  text-align: center;
+  font-size: 42px;
+  margin: 4% 0 1%;
+  font-weight: 600;
 }
 
 .Franchise_p {
-    margin-left: 5%;
+  margin: 0 5%;
 }
 
 .Franchise_p1 {
-    text-align: center;
-    font-size: 25px;
-    color: rgba(85, 68, 240, 0.586);
-    margin-top: 1%;
-}
-
-.Franchise_div {
-    height: 40vh;
-    width: 100%;
-    margin-top: 2.5%;
-    background-color: rgba(162, 162, 153, 0.204);
+  text-align: center;
+  font-size: 26px;
+  color: #ff8c00;
+  margin-bottom: 2%;
+  font-weight: 500;
 }
 
 .Franchise_p2 {
-    font-size: 20px;
-    margin-top: 5%;
-    margin-left: 5%;
-    margin-right: 5%;
+  font-size: 18px;
+  margin: 4% 5%;
+  line-height: 1.7;
+  color: #333;
 }
 
 .Franchise_span {
-    color: rgba(0, 128, 255, 0.974);
+  color: #007bff;
+  font-weight: 600;
 }
 
-.Franchise_div1 {
-    width: 100%;
-    text-align: center;
-    color: rgba(191, 19, 19, 0.633);
-}
-
-.Franchise_h {
-    margin-top: -10%;
-}
-
-.Franchise_c1 {
-    height: 40vh;
-    width: 30%;
-}
-
-.Franchise_div2 {
-    display: flex;
-    gap: 2%;
-    margin-left: 6%;
-    margin-top: 5%;
-}
-
-.Franchise_p3 {
-    color: rgb(255, 170, 0)
-}
-
-.r {
-    font-size: 50px;
-}
-
-.Franchise_div3 {
-    height: 10vh;
-    width: 18%;
-    border-radius: 50%;
-    background-color: rgba(255, 179, 0, 0.634);
+/* ===========================
+   SECTION BACKGROUNDS
+=========================== */
+.Franchise_div {
+  width: 100%;
+  padding: 40px 0;
+  background: linear-gradient(135deg, #fefcea, #f1da36);
 }
 
 .Franchise_div4 {
-    height: 35vh;
-    width: 100%;
-    margin-top: 2%;
-    color: black;
-    background-color: rgba(162, 162, 149, 0.204);
+  width: 100%;
+  padding: 40px 0;
+  background: #f5f5f5;
 }
 
-.Franchise_div4_1 {
-    margin-top: 3%;
+/* ===========================
+   CENTER TITLE
+=========================== */
+.Franchise_div1 {
+  text-align: center;
+  color: #b22222;
+  margin-bottom: 20px;
+}
+
+.Franchise_h,
+.Franchise_h1 {
+  font-weight: 600;
+}
+
+/* ===========================
+   FLEX CONTENT
+=========================== */
+.Franchise_div2 {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 5% auto;
+  width: 90%;
+}
+
+.Franchise_c1 {
+  width: 30%;
+  min-height: 260px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.Franchise_c1:hover {
+  transform: translateY(-8px);
+}
+
+/* ===========================
+   ICON CIRCLE
+=========================== */
+.Franchise_div3 {
+  height: 100px;
+  width: 100px;
+  margin: auto;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffb347, #ffcc33);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.r {
+  font-size: 48px;
+  color: white;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+.Franchise_button,
+.Franchise_button1 {
+  height: 48px;
+  width: 160px;
+  border: none;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 
 .Franchise_button {
-    background-color: rgba(7, 214, 7, 0.686);
-    margin-right: 2%;
-    height: 6vh;
-    width: 10%;
+  background: linear-gradient(135deg, #00c853, #64dd17);
+  color: white;
 }
 
 .Franchise_button1 {
-    background-color: rgba(255, 174, 0, 0.622);
-    height: 6vh;
-    width: 10%;
+  background: linear-gradient(135deg, #ff9800, #ffc107);
+  color: white;
 }
 
-.Franchise_h1 {
-    color: rgba(165, 42, 42, 0.462);
+.Franchise_button:hover,
+.Franchise_button1:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
 }
 
-.Franchise_p1 {
-    color: rgba(255, 132, 0, 0.816);
-    font-size: large;
+/* ===========================
+   INFO CARDS
+=========================== */
+.Franchise_main_div {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
 }
 
 .Franchise_div5 {
-    border-radius: 5%;
-    height: 20vh;
-    width: 30%;
-    margin-left: 10%;
-    margin-top: 1.5%;
-    text-align: left;
-    color: black;
-    background-color: rgba(222, 212, 212, 0.384);
-}
-
-.Franchise_main_div {
-    display: flex;
-    gap: 1%;
+  width: 28%;
+  padding: 20px;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  color: #333;
 }
 
 .Franchise_color {
-    color: green;
+  color: #2e7d32;
+  font-weight: 600;
 }
 
+/* ===========================
+   MOBILE & TABLET
+=========================== */
+@media (max-width: 768px) {
 
+  .Franchise_head {
+    font-size: 32px;
+    margin-top: 8%;
+  }
+
+  .Franchise_p1 {
+    font-size: 20px;
+  }
+
+  .Franchise_div2 {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .Franchise_c1 {
+    width: 85%;
+  }
+
+  .Franchise_main_div {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .Franchise_div5 {
+    width: 85%;
+  }
+
+  .Franchise_button,
+  .Franchise_button1 {
+    width: 70%;
+  }
+
+  .Franchise_div3 {
+    height: 90px;
+    width: 90px;
+  }
+
+  .r {
+    font-size: 36px;
+  }
+}
 
 /* ===========================
-       MOBILE RESPONSIVE
+   SMALL MOBILE
 =========================== */
-@media (max-width: 600px) {
+@media (max-width: 480px) {
 
-    .Franchise_head {
-        font-size: 28px;
-        margin-top: 10%;
-    }
+  .Franchise_head {
+    font-size: 26px;
+  }
 
-    .Franchise_p1 {
-        font-size: 20px;
-    }
+  .Franchise_p2 {
+    font-size: 15px;
+  }
 
-    .Franchise_div {
-        height: auto;
-        padding: 20px 0;
-    }
-
-    .Franchise_p2 {
-        font-size: 16px;
-        margin-left: 5%;
-        margin-right: 5%;
-        line-height: 1.6;
-    }
-
-    .Franchise_div2 {
-        flex-direction: column;
-        margin-left: 0;
-        gap: 20px;
-        align-items: center;
-    }
-
-    .Franchise_c1 {
-        width: 85%;
-        height: auto;
-    }
-
-    .Franchise_div3 {
-        width: 35%;
-        height: 12vh;
-    }
-
-    .Franchise_button,
-    .Franchise_button1 {
-        width: 40%;
-        height: 5.5vh;
-        font-size: 14px;
-    }
-
-    .Franchise_div4 {
-        height: auto;
-        padding: 20px 0;
-    }
-
-    .Franchise_div5 {
-        width: 80%;
-        height: auto;
-        margin-left: 10%;
-        padding: 15px;
-        font-size: 15px;
-    }
-
-    .Franchise_main_div {
-        flex-direction: column;
-        align-items: center;
-        gap: 20px;
-    }
-
-    .r {
-        font-size: 35px;
-    }
+  .Franchise_button,
+  .Franchise_button1 {
+    width: 90%;
+    height: 44px;
+  }
 }

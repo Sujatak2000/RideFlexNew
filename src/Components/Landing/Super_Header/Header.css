@@ -1,73 +1,91 @@
-/* MAIN HEADER */
+/* ===============================
+   MAIN HEADER
+================================ */
 .header-container {
   background-color: #ff9100;
-  color: white;
+  color: #fff;
   width: 100%;
-  padding: 8px 15px;
+  padding: 10px 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap;
+  box-sizing: border-box;
 }
 
-/* LEFT SIDE */
+/* ===============================
+   LEFT SECTION
+================================ */
 .header-left {
-  display: flex;
-  gap: 20px;
-  font-size: 14px;
-}
-
-/* RIGHT SIDE */
-.header-right {
   display: flex;
   align-items: center;
   gap: 18px;
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+
+/* ===============================
+   RIGHT SECTION
+================================ */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
 }
 
 .header-link {
   text-decoration: none;
   color: white;
   font-size: 14px;
-  font-weight: bold;
+  font-weight: 600;
+  white-space: nowrap;
 }
 
-/* ---------- MOBILE RESPONSIVE ---------- */
-
+/* ===============================
+   TABLET VIEW
+================================ */
 @media (max-width: 768px) {
-  /* Header stacked vertically */
   .header-container {
     flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-    padding-left: 20px;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
   }
 
-  /* Left side text becomes vertical */
   .header-left {
-    flex-direction: column;
-    gap: 5px;
+    justify-content: center;
     font-size: 13px;
   }
 
-  /* Icons + login/register in one row but smaller */
   .header-right {
-    gap: 15px;
-    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
   }
 
   .header-link {
-    font-size: 12px;
+    font-size: 13px;
   }
 }
 
-/* ---------- SMALL MOBILE (very small phones) ---------- */
+/* ===============================
+   MOBILE VIEW
+================================ */
 @media (max-width: 480px) {
-  .header-left span {
+  .header-container {
+    padding: 8px 12px;
+  }
+
+  .header-left {
+    flex-direction: column;
+    gap: 4px;
     font-size: 12px;
   }
 
-  .header-right span,
+  .header-right {
+    gap: 10px;
+  }
+
   .header-link {
-    font-size: 11px;
+    font-size: 12px;
   }
 }

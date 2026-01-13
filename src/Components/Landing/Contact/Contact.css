@@ -1,68 +1,133 @@
 /* ===========================
-   MAIN WRAPPER
+   MAIN WRAPPER – Glass + Gradient
 ===========================*/
 .c2 {
-    /* border: 2px solid green; */
     width: 90%;
-    max-width: 600px;
-    height: auto;
-    margin: 20px auto;
-    padding: 20px;
-    background: linear-gradient(rgba(255, 255, 255, 0.5),
-                                rgba(0, 0, 0, 0.4)),
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 16px;
+
+    background: linear-gradient(135deg, rgba(255,255,255,0.4), rgba(0,0,0,0.5)),
                 url('./backroung.jpg');
     background-size: cover;
     background-position: center;
+
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+
+    color: #fff;
     text-align: center;
-    color: black;
-    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
 }
 
 .c2 img {
     width: 100%;
     height: auto;
-    border-radius: 10px;
+    border-radius: 14px;
+    margin-top: 10px;
+    object-fit: cover;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+.c_button{
+    background-color:#ff9100 ;
+    color: white;
+    width: 200px;
 }
 
 
 /* ===========================
-   CONTACT CARD
+   CONTACT CARD – Soft UI
 ===========================*/
 .c3 .ant-card {
-    /* border: 2px solid red; */
     width: 90%;
-    max-width: 400px;
+    max-width: 420px;
     margin: 30px auto;
-    padding: 15px;
-    background-color: aliceblue;
-    border-radius: 10px;
+    padding: 20px;
+
+    background: #ffffff11;
+    border-radius: 14px;
+
+    box-shadow: 0 6px 22px rgba(0,0,0,0.15);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.c3 .ant-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
 }
 
 
 /* ===========================
-   CONTACT DIV
+   CONTACT DIV – Glass Card
 ===========================*/
 .Contact_div {
-    width: 90%;
-    max-width: 500px;
-    margin: 20px auto;
-    padding: 20px;
-    background: rgba(240, 240, 240, 0.6);
-    border-radius: 8px;
+    width: 92%;
+    max-width: 520px;
+    margin: 25px auto;
+    padding: 25px;
+
+    background: rgba(255,255,255,0.2);
+    border-radius: 12px;
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
     text-align: center;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.2);
 }
 
 .Contact_h {
-    color: rgb(255, 196, 0);
-    font-size: 28px;
+    color: #ff9100;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
 }
 
 
 /* ===========================
-   RESPONSIVE TEXT
+   RESPONSIVE DESIGN
 ===========================*/
+
+/* Tablet */
+@media (max-width: 900px) {
+    .c2 {
+        padding: 20px;
+    }
+    .Contact_h {
+        font-size: 28px;
+    }
+}
+
+/* Mobile */
 @media (max-width: 600px) {
+    .c2 {
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    .c3 .ant-card {
+        padding: 15px;
+    }
+
     .Contact_h {
         font-size: 22px;
+    }
+
+    .Contact_div {
+        padding: 18px;
+    }
+}
+
+/* Extra small phones */
+@media (max-width: 400px) {
+    .Contact_h {
+        font-size: 20px;
+    }
+
+    .c2 img {
+        border-radius: 10px;
     }
 }

@@ -43,7 +43,7 @@ function Contact() {
                   <Input />
                 </Form.Item>
                 <Form.Item>
-                  <center><Button htmlType='submit' type='primary'>Send Message</Button></center>
+                  <center><Button htmlType='submit' className='c_button'>Send Message</Button></center>
                 </Form.Item>
               </Form>
             </div>
@@ -51,7 +51,7 @@ function Contact() {
         </div>
       </div>
 
-      <br /><br /><br /><br /><br /><br />
+      <br />
 
       <div className='Contact_div'>
         <h1 className='Contact_h'>Raipur</h1><br />

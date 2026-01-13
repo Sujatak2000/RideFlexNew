@@ -11,7 +11,7 @@
    REGISTER MAIN CONTAINER
 =========================== */
 .Register_main_div {
-    background-color: aliceblue;
+    background-color: white;
     min-height: 100vh;
     padding: 20px 0;
 }

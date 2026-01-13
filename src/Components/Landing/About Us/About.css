@@ -1,28 +1,79 @@
-.about_specification {
-    margin-left: 40%;
-    color: rgb(255, 162, 0);
-}
-.about_information {
-    margin-left: 30%;
-    color: rgb(255, 162, 0);
-}
-.about_span{
-    font-size: 15px;
-    margin-left: 26%;
-}
-.about_span2{
-    font-size: 15px;
-    margin-left: 23%;
-}
+/* MAIN WRAPPER */
 .about_main_div {
-    /* border: 2px solid red; */
     width: 80%;
-    margin-left: 10%;
+    margin: 20px auto;
     box-shadow: 0 0 5px rgb(20, 60, 80);
+    padding: 20px;
 }
-.about_span1 {
-    margin-left: 4%;
+
+/* TITLES */
+.about_specification,
+.about_information {
+    text-align: center;
+    color: rgb(255, 162, 0);
+    margin: 10px 0;
 }
+
+/* TEXT SPANS */
+.about_span,
+.about_span2,
+.about_span1,
 .about_spe_span {
-    line-height: 2.3;
+    display: block;
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: center;
+    margin: 5px 0;
+}
+.about_main_div img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+
+/* RESPONSIVE BREAKPOINTS */
+
+/* 📱 Mobile (0–600px) */
+@media (max-width: 600px) {
+
+    .about_main_div {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .about_span,
+    .about_span2,
+    .about_span1 {
+        font-size: 14px;
+        text-align: center;
+    }
+}
+
+/* 📱 Tablet (600–900px) */
+@media (min-width: 600px) and (max-width: 900px) {
+    .about_main_div {
+        width: 90%;
+    }
+
+    .about_span,
+    .about_span2,
+    .about_span1 {
+        font-size: 15px;
+    }
+}
+
+/* 🖥 Laptop & Big Screens (900px+) */
+@media (min-width: 900px) {
+    .about_main_div {
+        width: 70%;
+    }
+
+    .about_specification,
+    .about_information {
+        font-size: 22px;
+    }
 }
